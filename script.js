@@ -1,4 +1,4 @@
-const BUSINESS_WHATSAPP = "916382210984";
+const BUSINESS_WHATSAPP = "917010530720";
 
 const form = document.getElementById("bookingForm");
 
